@@ -8,7 +8,7 @@ require (
 	github.com/spf13/pflag v1.1.0
 )
 
-require modernc.org/sqlite v1.63.0
+require modernc.org/sqlite v1.64.0
 
 require github.com/mark3labs/mcp-go v1.7.0
 
